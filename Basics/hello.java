@@ -1,5 +1,5 @@
 public class Hello {
     public static void main(String[] args) {
-        System.out.println("My DSA Journey Begins!");
+        System.out.println("I m learning Git!");
     }
 }
